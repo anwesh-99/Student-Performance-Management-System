@@ -1,0 +1,14 @@
+STUDENT PERFORMANCE MANAGEMENT SYSTEM
+Standalone PHP + MySQL edition — no WordPress.
+
+QUICK START:
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Extract this folder into C:\xampp\htdocs\
+4. Open http://localhost/Student-Performance-Standalone/install.php
+5. Then open http://localhost/Student-Performance-Standalone/login.php
+6. Login: admin
+   Password: admin123
+
+Read README.md for full setup and project details.
+Delete/rename install.php after setup. Keep this project local for demo use.
